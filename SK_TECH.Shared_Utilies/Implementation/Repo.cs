@@ -16,7 +16,6 @@ namespace SK_TECH.Shared_Utilies.Implementation
         {
             _db.Set<T>().Add(entity);
         }
-
         public void Delete(object Id)
         {
             T entity = _db.Set<T>().Find(Id);
