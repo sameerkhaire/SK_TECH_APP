@@ -1,0 +1,6 @@
+@SK_TECH.API_HostAddress = http://localhost:5048
+
+GET {{SK_TECH.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
